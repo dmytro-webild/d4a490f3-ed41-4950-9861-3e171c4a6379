@@ -115,7 +115,7 @@ export default function LandingPage() {
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/hand-marijuana-leaves_1150-12595.jpg"
       imageAlt="Modern interior of Best Budz Smoke Shop"
-      mediaAnimation="entrance-slide"
+      mediaAnimation="slide-up"
     />
   </div>
 
@@ -124,6 +124,7 @@ export default function LandingPage() {
       textboxLayout="default"
       gridVariant="three-columns-all-equal-width"
       useInvertedBackground={false}
+      animationType="slide-up"
       features={[
         {
           id: "expert-guidance",
@@ -164,6 +165,7 @@ export default function LandingPage() {
       textboxLayout="default"
       gridVariant="three-columns-all-equal-width"
       useInvertedBackground={false}
+      animationType="slide-up"
       products={[
         {
           id: "product-1",
@@ -249,6 +251,7 @@ export default function LandingPage() {
   <div id="contact" data-section="contact">
       <ContactFaq
       useInvertedBackground={false}
+      animationType="slide-up"
       faqs={[
         {
           id: "faq1",
